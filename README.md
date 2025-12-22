@@ -10,8 +10,6 @@ The system continuously measures the distance to obstacles in front of the vehic
 ---
 
 ## 🧠 System Architecture
-![System Block Diagram](Images/system_block.png)
-
 **Main components:**
 - **MCU:** STM32F103C8T6 (ARM Cortex-M3)
 - **Distance Sensor:** HC-SR04 Ultrasonic Sensor
