@@ -84,14 +84,17 @@ Drivers/     → STM32 HAL drivers
 Hardware/    → Schematic & hardware images
 Images/      → Demo & diagrams
 Report/      → Full technical report
+```
 📄 Documentation
 📘 Full technical report:
 Embedded System – Collision Warning Report
 👨‍💻 Author
+```text
 Dương Quốc Thịnh (Leader)
 Phạm Tuấn Hưng
 Đặng Ngọc Trường Chinh
 Trần Thảo Vy
 Nguyễn Thành Tài
-Nguyễn Thanh Trí 
+Nguyễn Thanh Trí
+```
 ⭐ If you find this project useful, feel free to give it a star!
