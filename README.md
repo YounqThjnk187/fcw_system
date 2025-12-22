@@ -59,8 +59,6 @@ Distance (cm) = (Time × 0.034) / 2
 | Safe Zone (>50 cm) | Green LED, No sound |
 | Danger Zone (<50 cm) | Red LED + Buzzer |
 
-![Real Demo](Images/real_demo.jpg)
-
 ---
 
 ## 📊 Experimental Results
@@ -90,8 +88,10 @@ Report/      → Full technical report
 📘 Full technical report:
 Embedded System – Collision Warning Report
 👨‍💻 Author
-Dương Quốc Thịnh
-GitHub: https://github.com/YounqThjnk187
-LinkedIn: https://www.linkedin.com/in/thjnk-younq-a9bb92380/
-Email: duongthinh1807@gmail.com
+Dương Quốc Thịnh (Leader)
+Phạm Tuấn Hưng
+Đặng Ngọc Trường Chinh
+Trần Thảo Vy
+Nguyễn Thành Tài
+Nguyễn Thanh Trí 
 ⭐ If you find this project useful, feel free to give it a star!
