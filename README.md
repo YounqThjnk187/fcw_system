@@ -79,10 +79,9 @@ Distance (cm) = (Time × 0.034) / 2
 
 ## 📂 Project Structure
 ```text
-Core/        → Application code
-Hardware/    → Schematic & hardware images
-Images/      → Demo & diagrams
-Report/      → Full technical report
+fcw/        → Full file project 
+Hardware/    → Schematic & diagrams
+Report/      → Full technical report, video demo 
 ```
 📄 Documentation
 📘 Full technical report:
