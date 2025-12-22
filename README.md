@@ -80,7 +80,6 @@ Distance (cm) = (Time × 0.034) / 2
 ## 📂 Project Structure
 ```text
 Core/        → Application code
-Drivers/     → STM32 HAL drivers
 Hardware/    → Schematic & hardware images
 Images/      → Demo & diagrams
 Report/      → Full technical report
