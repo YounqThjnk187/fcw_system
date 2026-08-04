@@ -86,13 +86,5 @@ Report/      → Full technical report, video demo
 📄 Documentation
 📘 Full technical report:
 Embedded System – Collision Warning Report
-👨‍💻 Author
-```text
-Dương Quốc Thịnh (Leader)
-Phạm Tuấn Hưng
-Đặng Ngọc Trường Chinh
-Trần Thảo Vy
-Nguyễn Thành Tài
-Nguyễn Thanh Trí
-```
+
 ⭐ If you find this project useful, feel free to give it a star!
